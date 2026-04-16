@@ -1,12 +1,12 @@
 [workspace]
 resolver = "3"
 members = [
-    "{{project-name}}-lib",
-    "{{project-name}}-bin",
+    "trustdept-lib",
+    "trustdept-bin",
 ]
 
 [workspace.package]
-authors = ["{{project-authors}}"]
+authors = ["nakiradu77"]
 edition = "2024"
-description = "{{project-description}}"
+description = "On-chain dept recognition services"
 license = "MIT OR Apache-2.0"

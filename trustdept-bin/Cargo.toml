@@ -1,5 +1,5 @@
 [package]
-name = "{{project-name}}-bin"
+name = "trustdept-bin"
 version = "0.1.0"
 edition.workspace = true
 authors.workspace = true
@@ -7,11 +7,11 @@ description.workspace = true
 license.workspace = true
 
 [[bin]]
-name = "{{project-name}}"
+name = "trustdept"
 path = "src/main.rs"
 
 [dependencies]
-{{project-name}}-lib = { path = "../{{project-name}}-lib" }
+trustdept-lib = { path = "../trustdept-lib" }
 blueprint-sdk = { version = "0.1.0-alpha.22", default-features = false, features = ["std", "tangle"] }
 tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }

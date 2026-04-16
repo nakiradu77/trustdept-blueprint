@@ -52,11 +52,11 @@ and follow the instructions to create a new project.
 ## Project Structure
 
 ```
-{{project-name}}/
+trustdept/
   Cargo.toml              # Workspace configuration
-  {{project-name}}-lib/   # Blueprint library with job definitions
+  trustdept-lib/   # Blueprint library with job definitions
     src/lib.rs            # Job implementation and router
-  {{project-name}}-bin/   # Blueprint runner binary
+  trustdept-bin/   # Blueprint runner binary
     src/main.rs           # Main entry point
   contracts/              # Solidity smart contracts
 ```

@@ -6,9 +6,9 @@ ignore = [".github/workflows/release.yml", ".github/workflows/verify-template.ym
 [placeholders.project-description]
 type = "string"
 prompt = "Project description?"
-default = "A Tangle EVM blueprint"
+default = "On-chain dept recognition services"
 
 [placeholders.project-authors]
 type = "string"
-prompt = "Author name?"
+prompt = "nakiradu77"
 default = "Tangle Network"

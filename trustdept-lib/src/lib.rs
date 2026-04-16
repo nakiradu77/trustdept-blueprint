@@ -1,4 +1,4 @@
-//! {{project-description}}
+//! On-chain dept recognition services
 
 use blueprint_sdk::Router;
 use blueprint_sdk::tangle::extract::{Caller, TangleArg, TangleResult};

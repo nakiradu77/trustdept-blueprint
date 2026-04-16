@@ -27,11 +27,11 @@ RUN apt-get update && \
     apt-get install -y libssl3 && \
     rm -rf /var/lib/apt/lists/*
 
-COPY --from=app-builder /app/target/release/{{project-name}}-blueprint-bin /usr/local/bin
+COPY --from=app-builder /app/target/release/trustdept-blueprint-bin /usr/local/bin
 
-LABEL org.opencontainers.image.authors="{{authors}}"
-LABEL org.opencontainers.image.description="{{project-description}}"
-LABEL org.opencontainers.image.source="https://github.com/{{gh-username}}/{{project-name}}"
+LABEL org.opencontainers.image.authors="nakiradu77"
+LABEL org.opencontainers.image.description="On-chain dept recognition services"
+LABEL org.opencontainers.image.source="https://github.com/nakiradu77/trustdept"
 LABEL org.opencontainers.image.licenses="MIT OR Apache-2.0"
 
 ENV RUST_LOG="info"
@@ -42,4 +42,4 @@ ENV SERVICE_ID=0
 ENV CHAIN="testnet"
 ENV KEYSTORE_URI="./keystore"
 
-ENTRYPOINT ["/usr/local/bin/{{project-name}}-blueprint-bin", "run"]
+ENTRYPOINT ["/usr/local/bin/trustdept-blueprint-bin", "run"]

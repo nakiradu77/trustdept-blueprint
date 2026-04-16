@@ -1,4 +1,4 @@
-//! Blueprint runner for {{project-name}}.
+//! Blueprint runner for trustdept.
 
 use {{crate_name}}_lib::router;
 use blueprint_sdk::contexts::tangle::TangleClientContext;
@@ -44,7 +44,7 @@ async fn main() -> Result<(), blueprint_sdk::Error> {
         .service_id
         .ok_or_else(|| blueprint_sdk::Error::Other("SERVICE_ID missing".into()))?;
 
-    info!("Starting {{project-name}} blueprint for service {service_id}");
+    info!("Starting trustdept blueprint for service {service_id}");
 
     // Create producer (listens for JobSubmitted events) and consumer (submits results)
     let tangle_producer = TangleProducer::finalized_blocks(tangle_client.rpc_client.clone())
@@ -59,7 +59,7 @@ async fn main() -> Result<(), blueprint_sdk::Error> {
         .producer(tangle_producer)
         .consumer(tangle_consumer)
         .with_shutdown_handler(async {
-            info!("Shutting down {{project-name}} blueprint");
+            info!("Shutting down trustdept blueprint");
         })
         .run()
         .await;
